@@ -10,7 +10,7 @@ My personal Void Linux rice.
 
 - sway compositor and accompanying utilities like swaylock, swayidle, swaybg etc...
 - waybar
-- bemenu
+- fuzzel
 - foot terminal
 - fish shell
 - elio terminal file manager
