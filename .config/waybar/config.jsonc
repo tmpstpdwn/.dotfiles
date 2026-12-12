@@ -12,6 +12,7 @@
     "modules-center": [],
     "modules-right": [
         "network",
+        "bluetooth",
         "custom/uptime",
         "wireplumber",
         "backlight",
@@ -41,6 +42,15 @@
         "format-linked":      "󰈁 linked",
         "tooltip": false,
         "interval": 5
+    },
+
+    "bluetooth": {
+        "format":                "󰂯 on",
+        "format-connected":      "󰂱 {device_alias}",
+        "format-off":            "󰂲 off",
+        "format-disabled":       "󰂲 off",
+        "format-no-controller":  "",
+        "tooltip": false
     },
 
     "custom/uptime": {

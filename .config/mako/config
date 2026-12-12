@@ -29,16 +29,10 @@ border-color=#1e1e1e
 text-color=#555555
 
 [urgency=low]
-border-color=#1e1e1e
-text-color=#555555
 default-timeout=5000
 
 [urgency=normal]
-border-color=#1e1e1e
-text-color=#c8c8c8
 default-timeout=5000
 
 [urgency=high]
-border-color=#9e4444
-text-color=#9e4444
 default-timeout=0

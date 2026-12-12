@@ -1,3 +1,6 @@
 if status is-interactive
-    # Commands to run in interactive sessions can go here
+    # stuff
 end
+
+set -gx WALL_DIR $HOME/Pictures/Wallpapers
+fish_add_path -g $HOME/.cargo/bin $HOME/.local/bin

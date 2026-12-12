@@ -6,7 +6,22 @@ LAST_FULL=0
 LOW=20
 NOW=0
 
+can_notify() {
+    timeout 2 dbus-send --session --print-reply \
+        --dest=org.freedesktop.DBus /org/freedesktop/DBus \
+        org.freedesktop.DBus.NameHasOwner \
+        string:org.freedesktop.Notifications 2>/dev/null |
+        grep -q 'boolean true'
+}
+
+n=0
 while true; do
+    if (( ++n % 30 == 0 )); then
+        if ! can_notify; then
+            exit 0
+        fi
+    fi
+
     LEVEL=$(cat /sys/class/power_supply/BAT0/capacity)
     STATE=$(cat /sys/class/power_supply/BAT0/status)
     NOW=$(date +%s)

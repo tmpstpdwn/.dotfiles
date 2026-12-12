@@ -66,6 +66,7 @@ window#waybar {
 }
 
 #network,
+#bluetooth,
 #custom-uptime,
 #wireplumber,
 #backlight,
@@ -88,6 +89,12 @@ window#waybar {
     color: @red;
 }
 
+#bluetooth.connected {
+    color: @green;
+}
+
+#bluetooth.off,
+#bluetooth.disabled,
 #wireplumber.muted {
     opacity: 0.38;
 }
